@@ -34,7 +34,7 @@ export const signup = {
     ref: "short-link-referral",
     event: "recQ6BUrgLYAcLZ7M",
   },
-  placeholder: "put ya email here",
+  placeholder: "sign-ups are closed :P",
   button: "sign up!",
 } as const;
 
