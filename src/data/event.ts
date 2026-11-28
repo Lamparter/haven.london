@@ -18,7 +18,7 @@ export const event = {
 
 /** Search and social metadata. The page title and description are written around what people actually search for. */
 export const seo = {
-  title: "Haven London – Hack Club's High School Hackathon in London",
+  title: `${event.name}`,
   description: `Haven London is Hack Club's free high school hackathon in London for ages 13-18. Build a game with friends on ${event.dateShort} in Pimlico. Food included.`,
   ogImage: "/images/og-image.jpg",
   ogImageWidth: 1200,
